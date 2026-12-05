@@ -1,6 +1,6 @@
 {
   "name": "mulmo-movie",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "type": "module",
   "description": "AI-powered video processing tool with transcription, translation, and speaker identification",
   "main": "lib/index.js",
